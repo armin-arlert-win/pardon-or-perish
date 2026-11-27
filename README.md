@@ -1,6 +1,6 @@
 [![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 [![Rank](https://make.fun/badge/turkey-run-game-01/armin-arlert-win/pardon-or-perish/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard)
-[![Reward](https://make.fun/badge/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![Reward](https://make.fun/badge/turkey-run-game-01/armin-arlert-win/pardon-or-perish/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
 
 # PARDON OR PERISH — the turkey who refused to be dinner
 
